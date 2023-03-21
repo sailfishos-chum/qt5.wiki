@@ -24,7 +24,7 @@
 ```  
 Requires:       opt-qt5-qtquickcontrols2 >= 5.15.8
 Requires:       qt-runner
-BuildRequires:  opt-qt5-qtdeclarative-devel >= 5.158
+BuildRequires:  opt-qt5-qtdeclarative-devel >= 5.15.8
 BuildRequires:  opt-qt5-qtquickcontrols2-devel >= 5.15.8
 BuildRequires:  desktop-file-utils
 ```
