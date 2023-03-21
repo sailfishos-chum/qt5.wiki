@@ -87,3 +87,11 @@ Window {
         }
 }
 ```
+* Set the default target  
+```
+sfdk config target=SailfishOS-4.5.0.18-aarch64
+```
+* Build the project  
+```
+sfdk build
+```
