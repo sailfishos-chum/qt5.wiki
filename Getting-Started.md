@@ -20,10 +20,11 @@
 * Edit the RPM .spec file  
   Change the Requires/BuildRequires to  
 ```  
-  Requires:       opt-qt5-qtquickcontrols2 >= 5.15.8
-  BuildRequires:  opt-qt5-qtdeclarative-devel >= 5.158
-  BuildRequires:  opt-qt5-qtquickcontrols2-devel >= 5.15.8
-  BuildRequires:  desktop-file-utils
+Requires:       opt-qt5-qtquickcontrols2 >= 5.15.8
+Requires:       qt-runner
+BuildRequires:  opt-qt5-qtdeclarative-devel >= 5.158
+BuildRequires:  opt-qt5-qtquickcontrols2-devel >= 5.15.8
+BuildRequires:  desktop-file-utils
 ```
 * Edit main.cpp to use plain Qt, not libsailfishapp
 ```
