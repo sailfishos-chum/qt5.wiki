@@ -51,3 +51,37 @@ int main(int argc, char *argv[])
     return app.exec();
 }
 ```
+* Edit main.qml to use QtQuickControls2
+```
+import QtQuick 2.15
+import QtQuick.Window 2.15
+import QtQuick.Controls 2.15
+
+Window {
+    visible: true
+    title: qsTr("QQC2 Test")
+
+    Column {
+        Text {
+            text: "QQC2 Test"
+        }
+
+        Button{
+            text: "Red"
+            onClicked: {
+                rect.color = "red"
+            }
+        }
+        Button {
+            text: "Blue"
+            onClicked: {
+                rect.color = "blue"
+            }
+        }
+        Rectangle {
+            id: rect
+            width: 100
+            height: 100
+        }
+}
+```
