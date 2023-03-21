@@ -3,6 +3,8 @@
 ## Prerequisites
 * SailfishOS SDK is installed and set up
 * sfdk command is available in your environment
+* Read  
+  https://docs.sailfishos.org/Develop/Apps/Tutorials/Building_packages_-_advanced_techniques/
 
 ## Setting up the build engine
 * Get the name of your build target  
