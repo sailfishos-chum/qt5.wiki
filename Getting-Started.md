@@ -17,8 +17,10 @@
 
 ## Build the project
 * Clone our sample project 
+```
   git clone https://github.com/sailfishos-chum/sample-sfos-qqc2
   cd sample-sfos-qqc2
+```
 * Set the default target  
 ```
 sfdk config target=SailfishOS-4.5.0.18-aarch64
