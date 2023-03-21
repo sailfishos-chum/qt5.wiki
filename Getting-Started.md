@@ -16,10 +16,11 @@
   sfdk tools target exec SailfishOS-4.5.0.18-aarch64 zypper ref 
 
 ## Build the project
-* Clone our sample project 
+* Clone our sample project  
+  The sample contains a pre-configured .spec and project to get you started quickly
 ```
-  git clone https://github.com/sailfishos-chum/sample-sfos-qqc2
-  cd sample-sfos-qqc2
+git clone https://github.com/sailfishos-chum/sample-sfos-qqc2
+cd sample-sfos-qqc2
 ```
 * Set the default target  
 ```
