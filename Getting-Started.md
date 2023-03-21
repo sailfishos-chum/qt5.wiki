@@ -25,7 +25,7 @@
   BuildRequires:  opt-qt5-qtquickcontrols2-devel >= 5.15.8
   BuildRequires:  desktop-file-utils
 ```
-* Edit main.cpp
+* Edit main.cpp to use plain Qt, not libsailfishapp
 ```
 #include <QGuiApplication>
 #include <QQmlApplicationEngine>
