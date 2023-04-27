@@ -14,7 +14,7 @@ sfdk tools list
 ```  
 * Add the repository to the build target
 ```
-sfdk tools target exec SailfishOS-4.5.0.18-aarch64 ssu ar qt515 https://repo.sailfishos.org/obs/home:/rinigus:/qt515:/packaging/sailfish_latest_aarch64/   
+sfdk tools target exec SailfishOS-4.5.0.18-aarch64 ssu ar chum https://repo.sailfishos.org/obs/sailfishos:/chum/4.5.0.19_aarch64
 sfdk tools target exec SailfishOS-4.5.0.18-aarch64 ssu ur  
 sfdk tools target exec SailfishOS-4.5.0.18-aarch64 zypper ref 
 ```
