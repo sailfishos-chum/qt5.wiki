@@ -1,14 +1,13 @@
-# Getting Started Guide for Devs
+## Getting started with Qt 5.15 for developers
 
-## Prerequisites
+### Prerequisites
 * SailfishOS SDK is installed and set up
-* sfdk command is available in your environment
-* Read  
-  https://docs.sailfishos.org/Develop/Apps/Tutorials/Building_packages_-_advanced_techniques/
+* `sfdk` command is available in your environment
+* Read ["Building packages - advanced techniques/" on docs.sailfishos.org](https://docs.sailfishos.org/Develop/Apps/Tutorials/Building_packages_-_advanced_techniques/)
 
-## Setting up the build engine
+### Setting up the build engine
 * Get the name of your build target  
-  It will be something like SailfishOS-4.5.0.18-aarch64 
+  It will be something like `SailfishOS-4.5.0.18-aarch64`
 ```
 sfdk tools list
 ```  
@@ -18,9 +17,9 @@ sfdk tools target exec SailfishOS-4.5.0.18-aarch64 ssu ar chum https://repo.sail
 sfdk tools target exec SailfishOS-4.5.0.18-aarch64 ssu ur  
 sfdk tools target exec SailfishOS-4.5.0.18-aarch64 zypper ref 
 ```
-## Build the project
-* Clone our sample project  
-  The sample contains a pre-configured .spec and project to get you started quickly
+### Build the project
+* Clone our example project  
+  This example contains pre-configured `.spec` and `.pro` (Qt project) files to let you start quickly.
 ```
 git clone https://github.com/sailfishos-chum/sample-sfos-qqc2
 cd sample-sfos-qqc2
@@ -37,4 +36,4 @@ sfdk build
 ```
 sfdk deploy --sdk
 ```
-* Run the sample application on the device
+* Run the example application on a SailfishOS device
